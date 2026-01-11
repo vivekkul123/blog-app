@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+
+
+/* =========================
+   GLOBAL BODY STYLES
+========================= */
+body {
+  background-color: #f1f5f9;       /* slate-100 */
+  color: #1e293b;                  /* slate-800 */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Dark mode */
+.dark body {
+  background-color: #0f172a;       /* slate-900 */
+  color: #f8fafc;             
+  text-emphasis-color: white;     /* slate-100 */
+}
+
+/* =========================
+   INPUT & TEXTAREA
+========================= */
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #cbd5f5;       /* light border */
+  border-radius: 0.5rem;           /* rounded-lg */
+  padding: 0.75rem;                /* p-3 */
+  outline: none;
+  font-size: 1rem;
+  background-color: #ffffff;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/* Focus ring */
+input:focus,
+textarea:focus {
+  border-color: #6366f1;           /* indigo-500 */
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.4);
+}
+
+/* Dark mode input */
+.dark input,
+.dark textarea {
+  background-color: #1e293b;       /* slate-800 */
+  border-color: #334155;           /* slate-700 */
+  color: #f8fafc;
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
